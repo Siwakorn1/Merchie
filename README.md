@@ -4,7 +4,7 @@
 
 Merchie gives Thai online shops a daily health score and helps them fix legal, platform and reputation problems before the shop gets suspended. It is a prototype built for the Chula LegalTech Year 8 competition.
 
-<img src="docs/brand/merchie-reference.jpg" alt="Merchie, a soft blue cloud mascot" width="200">
+<img src="app-icon/merchie-ori-icon.png" alt="Merchie, a soft blue cloud mascot" width="200">
 
 Sellers on Shopee, Lazada, TikTok Shop and Instagram often work alone, and few have time to watch every platform or keep up with the law. A risky product claim, a late shipment or a badly worded reply can cost them their shop.
 
