@@ -2,7 +2,10 @@
 
 Living status doc. **Update this file at the end of every work session**: what changed, what's decided, and what's still open. CLAUDE.md holds the rules; this file holds where things stand. For a self-contained technical brief (stack, APIs, social listening, AI plan) to hand to another engineer or AI, see `docs/technical-overview.md`.
 
-_Last updated: 2026-11-11 (end of session 2)_
+_Last updated: 2026-12-31_
+
+## README (2569-12-31)
+- Added `README.md` (English): features, what is real vs simulated, setup, demo walkthrough, structure. Keep its demo scores (59, 69, 76) and simulated list in step with the app. No license chosen yet.
 
 ## Technical research (2569-11-12)
 - Wrote `docs/technical-overview.md`: current stack and folder map, plan table, what each platform API needs (developer app review + seller OAuth; Shopee has a sandbox; LINE can start now), social listening (Wisesight Zocial Eye covers Pantip; Merchie does own-channel listening in phase 1, partner data in phase 2), and the AI plan (Claude: Opus 5.5 for legal outputs, Sonnet 5.5 or low-effort Opus for chat, Haiku 5.5 for bulk review classification; caching, batch, structured outputs; under ~$2 per Care shop per month).
